@@ -291,7 +291,6 @@ Create a CLI script (src/marathon-engine/cli.ts) that:
 
 Add sample TestSteps in examples/teststeps/login-steps.json for testing:
 
-```json
 [
   {
     "id": "step-1",
@@ -336,7 +335,7 @@ Add sample TestSteps in examples/teststeps/login-steps.json for testing:
     "isLastStep": true
   }
 ]
-```
+
 
 Include README.md with:
 - Purpose of the module
